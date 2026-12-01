@@ -1,5 +1,5 @@
 env          = "prod"
-bucket_names = ["app", "logs", "assets"]
+bucket_names = ["app", "logs", "assets", "backup"]
 versioning   = true
 
 extra_tags = {
