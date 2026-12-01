@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+crash.log
+
+*.tfplan
+plan.out
+plan.json
+review.md
+.env
+*.env
